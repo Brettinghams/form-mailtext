@@ -10,6 +10,7 @@
     "TYPO3 CMS"
   ],
   "require": {
+    "php": ">= 8.2",
     "typo3/cms-core": "^13.4 || ^14.0",
     "typo3/cms-form": "^13.4 || ^14.0"
   },
