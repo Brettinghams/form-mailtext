@@ -1,5 +1,6 @@
 <?php
 declare(strict_types = 1);
+
 namespace Kitzberger\FormMailtext\ViewHelpers;
 
 use TYPO3Fluid\Fluid\Core\ViewHelper\AbstractViewHelper;
@@ -18,7 +19,7 @@ class RenderMessageViewHelper extends AbstractViewHelper
      *
      * @internal
      */
-    public function initializeArguments()
+    public function initializeArguments(): void
     {
         $this->registerArgument('message', 'string', 'The message definied in the plugin', false);
     }
@@ -28,7 +29,7 @@ class RenderMessageViewHelper extends AbstractViewHelper
      *
      * @return string the rendered form values
      */
-    public function render()
+    public function render(): string
     {
         $message = $this->arguments['message'];
 
